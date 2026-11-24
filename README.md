@@ -50,13 +50,31 @@ ANE can be useful for:
 * Creating test data and folder structures
 * General IT and file-management tasks
 
-## Freeware
+---
 
-ANE is released as **freeware** by **Avarwand Software**.
+## License
 
-You may use ANE free of charge for personal and commercial purposes. Redistribution is permitted under the terms of the included EULA.
+ANE is **freeware**, released under a custom End User License Agreement (EULA) by **Avarwand**.
 
-For complete licensing terms, see [LICENSE.md](LICENSE.md).
+You may use and share ANE free of charge, subject to the terms of the included [LICENSE.md](LICENSE.md).
+
+ANE is provided **"as is"**, without warranty of any kind.
+
+---
+
+## Code Statistics
+
+Initial Release: December 2025 <br> 
+Latest Update: November 2026 (v2.1.30.1)
+
+![Code lines per version](docs/statistics_Codelines.svg) ![Complexity per version](docs/statistics_Complexity.svg)
+
+---
+
+## Contributing
+
+ANE is primarily maintained by Avarwand.
+Suggestions, bug reports, and improvement ideas are welcome. Pull requests are currently not accepted.
 
 ---
 
@@ -64,13 +82,7 @@ For complete licensing terms, see [LICENSE.md](LICENSE.md).
 
 **Developed by Avarwand Software**
 
-**Initial Release:** December 2025 <br> 
-**Latest Update:** November 2026 (v2.1.30.1)
-
-<img width="3300" height="1056" alt="ASm_statistics_Versions of ANE_2026-11-01" src="https://github.com/user-attachments/assets/5718a19f-6996-46bc-94b8-098dc85633da" />
-
-
 📧 [avarwand@yahoo.com](mailto:avarwand@yahoo.com)  
 🌐 [github.com/avarwand](https://github.com/avarwand/)
 
-© 2025–2026 Avarwand. All rights reserved.
+© 2025-2026 Avarwand. All rights reserved.
