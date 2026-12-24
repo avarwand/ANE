@@ -67,7 +67,7 @@ ANE is provided **"as is"**, without warranty of any kind.
 Initial Release: December 2025 <br> 
 Latest Update: November 2026 (v2.1.30.1)
 
-![Code lines per version](docs/statistics_Codelines.svg) ![Complexity per version](docs/statistics_Complexity.svg)
+![Code lines Progression and Complexity Progression](docs/statistics_Codelines_Complexity.svg)
 
 ---
 
