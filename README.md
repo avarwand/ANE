@@ -30,7 +30,7 @@ It provides a simple interface for performing common bulk file operations withou
 
 ## Installation
 
-The easiest way to install ANE is with WinGet:
+The easiest way to install ANE is through WinGet:
 
 ```powershell
 winget install Avarwand.ANE
